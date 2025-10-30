@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Stepwise - Shoe Marketplace App
 
 **Stepwise** is a dynamic e-commerce platform that blends a diverse shoe collection with an intuitive, stylish shopping experience. Designed for trendsetters and everyday shoppers alike, Stepwise offers curated selections, smart recommendations, and seamless navigation to make finding the perfect pair effortless.
@@ -258,3 +259,6 @@ This project is created for educational purposes as part of BSIT coursework.
 ---
 
 *Stepwise - Where every step is a statement of style* 👟✨
+=======
+# shopease1
+>>>>>>> cb88348de3e03594163e1ce64168a2e1c9629952
